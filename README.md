@@ -1,12 +1,21 @@
 # AccordScale: Feature Skew Mitigation in Slice-Based FL-IDS
 
-## Manuscript
+## Publication
 
 **AccordScale: Feature Skew Mitigation in Slice-Based FL-IDS**
 
-Intended journal: **IEEE Access** (Regular Manuscript).
+Published in **IEEE Access**, vol. **14**, pp. **175670-175689**, **2026**.
 
-Status: submission draft in preparation, as of October 15, 2026; not yet submitted or accepted.
+Authors: **Min-Gyu Kim** and **Jonghyun Kim**.
+
+- [IEEE Xplore article](https://ieeexplore.ieee.org/document/11783333)
+- DOI: [10.1109/ACCESS.2026.3752176](https://doi.org/10.1109/ACCESS.2026.3752176)
+
+## Citation
+
+If you use AccordScale in your research, please cite the associated article.
+Citation metadata is available in [CITATION.cff](CITATION.cff) and
+[CITATION.bib](CITATION.bib). The DOI above identifies the article, not a software release.
 
 ## SliceSecure dataset reference
 

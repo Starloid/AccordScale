@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use AccordScale, please cite the published article below."
+type: software
+title: AccordScale
+authors:
+  - family-names: Kim
+    given-names: Min-Gyu
+  - family-names: Kim
+    given-names: Jonghyun
+repository-code: "https://github.com/Starloid/AccordScale"
+preferred-citation:
+  type: article
+  title: "AccordScale: Feature Skew Mitigation in Slice-Based FL-IDS"
+  authors:
+    - family-names: Kim
+      given-names: Min-Gyu
+    - family-names: Kim
+      given-names: Jonghyun
+  journal: IEEE Access
+  volume: 14
+  year: 2026
+  month: 11
+  date-published: "2026-11-09"
+  start: 175670
+  end: 175689
+  doi: "10.1109/ACCESS.2026.3752176"
+  url: "https://ieeexplore.ieee.org/document/11783333"
